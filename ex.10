@@ -1,0 +1,14 @@
+print("NAME: SHAIKH ROZYBUSHRA UIN:251A006 ")
+print ("DATE:10-2-26")
+
+n = int(input("ENTER THE NUMBER: "))
+
+if n <= 1:
+    print("NUMBER IS NOT PRIME")
+else:
+    for i in range(2, n):
+        if n % i == 0:
+            print("NUMBER IS NOT PRIME")
+            break
+    else:
+        print("NUMBER IS PRIME")
